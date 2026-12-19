@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.env*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.sqlite3
+frontend/public/offline-map/tiles/**
+!frontend/public/offline-map/tiles/README.md
+!frontend/public/offline-map/tiles/.gitkeep

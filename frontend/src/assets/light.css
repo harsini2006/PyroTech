@@ -1,0 +1,473 @@
+/* Light, low-noise operator theme. The dashboard uses no external image assets. */
+:root {
+  color-scheme: light;
+  --bg: #f3f5f6;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --panel2: #f7f9fa;
+  --line: #d7dfe3;
+  --line-soft: #e7ecef;
+  --text: #1d2a31;
+  --muted: #596a73;
+  --quiet: #6f7d84;
+  --cyan: #087c91;
+  --amber: #996000;
+  --red: #b42318;
+  --green: #237a4d;
+  --blue: #28678d;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body,
+.main-shell { background: var(--bg); color: var(--text); }
+.sidebar,
+.topbar,
+.panel,
+.kpi-card,
+.health-summary-card,
+.confirm-modal,
+.notification-popover { background: #fff; border-color: var(--line); }
+.sidebar { box-shadow: 1px 0 3px #12222a08; }
+.brand-lockup,
+.sidebar-help,
+.sidebar-foot,
+.topbar,
+.global-footer { border-color: var(--line-soft); }
+.brand-name,
+.operator-name,
+.nav-item.active,
+.nav-item:hover,
+.page-heading h1,
+.panel-title-row h2,
+.kpi-value,
+.activity-copy b,
+.confidence-split strong,
+.classification-value,
+.visual-result-row > strong,
+.incident-detail h2,
+.incident-id,
+.incident-event b,
+.diagnostic-device-copy b,
+.setting-row b,
+.setting-value-row b,
+.robot-state-grid b { color: #1c2a31; }
+.brand-name span { color: var(--amber); }
+.brand-name small,
+.eyebrow,
+.nav-caption,
+.panel-title-row p,
+.page-heading p,
+.activity-copy span,
+.kpi-bottom > span,
+.sensor-disclaimer,
+.incident-summary,
+.diagnostic-device-copy span,
+.setting-row small,
+.setting-value-row small { color: #61717a; }
+.workspace-chip,
+.nav-item:hover,
+.icon-button:hover,
+.icon-button.selected,
+.connection-pill,
+.button-secondary,
+.kpi-icon,
+.device-icon,
+.diagnostic-device-icon,
+.camera-placeholder { background: #f5f8f9; }
+.workspace-chip,
+.connection-pill,
+.button-secondary,
+.button-primary,
+.badge,
+.icon-button:hover,
+.icon-button.selected { border-color: #cbd6db; }
+.workspace-chip,
+.nav-item { color: #43545d; }
+.nav-item.active { background: #fff5e6; border-color: #e7c994; color: #704600; }
+.nav-item.active svg { color: var(--amber); }
+.nav-count { color: #805100; background: #fff4df; border-color: #ecd4a7; }
+.workspace-dot { box-shadow: none; }
+.sidebar-foot,
+.global-footer { color: #68777f; }
+.topbar { background: #fff; }
+.crumb { color: #667780; }
+.crumb span { color: #28373e; }
+.top-clock,
+.top-clock strong,
+.operator-chip,
+.connection-pill,
+.icon-button { color: #45565e; }
+.connection-pill .tiny-dot { background: #98a6ac; }
+.avatar { background: #edf2f4; border-color: #d4dfe3; color: #34464e; }
+.system-status { color: #237a4d; }
+.demo-ribbon { background: #fff7e9; border-color: #ead5b0; color: #6f552c; }
+.demo-ribbon b { color: #825300; }
+.demo-ribbon button { color: #755019; }
+.demo-ribbon .simulation-stream-status { margin-left: auto; color: #6a7479; font: 8px var(--mono); white-space: nowrap; }
+.demo-ribbon .simulation-stream-status.connected { color: #237a4d; }
+.demo-ribbon .simulation-stream-status.offline { color: #805400; }
+.demo-ribbon button { margin-left: 10px; }
+.page-heading h1 { font-weight: 650; }
+.global-alert { background: #fff8ec; border-color: #e8d1a7; }
+.global-alert strong { color: #76500e; }
+.global-alert > div:nth-child(2) span { color: #765f38; }
+.alert-mark { background: #fff0d4; border-color: #ead3a5; }
+.badge-amber { color: #79500c; border-color: #e7d2aa; background: #fff6e6; }
+.badge-red { color: #9c2820; border-color: #e4c3c0; background: #fff1ef; }
+.badge-green { color: #216442; border-color: #c5dfd0; background: #eff8f2; }
+.badge-blue { color: #1d6076; border-color: #c5dce2; background: #eef7f9; }
+.badge-neutral { color: #4f6068; border-color: #d2dce0; background: #f4f7f8; }
+.kpi-top > span,
+.kpi-status,
+.matrix-head,
+.incident-head,
+.assessment-head,
+.system-log-heading,
+.system-log time,
+.matrix-name small,
+.matrix-row time { color: #62727a; }
+.kpi-icon.cyan,
+.env-icon.cyan,
+.activity-icon.blue,
+.device-icon,
+.diagnostic-device-icon { color: #087c91; background: #edf7f8; }
+.kpi-icon.amber,
+.env-icon.amber,
+.activity-icon.amber { color: #996000; background: #fff5e4; }
+.kpi-icon.green,
+.activity-icon.green { color: #237a4d; background: #eef7f1; }
+.kpi-icon.blue { color: #28678d; background: #eff5f9; }
+.kpi-icon.red { color: #b42318; background: #fff0ee; }
+.panel-title-row,
+.activity-item,
+.assessment-row,
+.matrix-row,
+.connection-detail,
+.diagnostic-row,
+.setting-row,
+.setting-value-row { border-color: var(--line-soft); }
+.confidence-split,
+.agreement-row,
+.decision-note,
+.flame-sensor-row,
+.chart-panel-heading,
+.detection-legend { border-color: var(--line-soft); }
+.confidence-split > div + div { border-color: var(--line-soft); }
+.meter,
+.qualitative-meter i,
+.bar-track,
+.reliability > i { background: #e4eaed; }
+.agreement-icon { background: #edf7f8; color: #087c91; }
+.agreement-row b,
+.decision-row span,
+.assessment-row,
+.matrix-row,
+.incident-row,
+.robot-state-grid b,
+.diagnostic-device-copy b { color: #35474f; }
+.decision-note p,
+.agreement-row span,
+.environment-value .eyebrow,
+.env-detail,
+.flame-mini > span,
+.sensor-disclaimer { color: #63737b; }
+.camera-scene.camera-placeholder {
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-block: 1px solid var(--line-soft);
+  background: #f5f8f9;
+  color: #62727a;
+  font-family: inherit;
+}
+.camera-scene.camera-placeholder svg { color: #72858d; }
+.camera-scene.camera-placeholder strong { color: #30434b; font-size: 12px; font-weight: 600; }
+.camera-scene.camera-placeholder span { font-size: 10px; }
+.camera-scene.camera-placeholder small { color: #7b898f; font: 8px var(--mono); letter-spacing: .5px; }
+.camera-panel .panel-title-row .live-indicator { display: none; }
+.camera-panel .panel-title-row p { font-size: 0; }
+.camera-panel .panel-title-row p::after { content: 'No video source connected'; font-size: 9px; }
+.camera-footer > span { display: none; }
+.camera-footer::before { content: 'CAM-01 · NO SIGNAL · NO FRAMES RECEIVED'; color: #63747b; font: 8px var(--mono); }
+.live-camera-panel .panel-title-row p { font-size: 0; }
+.live-camera-panel .panel-title-row p::after { content: 'No camera connected · sample inference outputs only'; font-size: 9px; }
+.live-camera-panel .detection-legend .muted { font-size: 0; }
+.live-camera-panel .detection-legend .muted::after { content: 'Sample model output'; font: 8px var(--mono); }
+.camera-panel .camera-scene.camera-placeholder { height: 230px; }
+.live-camera-panel .camera-scene.camera-placeholder { height: 300px; }
+.camera-mini-wrap .camera-scene.camera-placeholder,
+.camera-mini-panel .camera-scene.camera-placeholder { height: 145px; }
+.camera-footer,
+.detection-legend { color: #596b74; }
+.camera-footer .inline-link,
+.inline-link,
+.text-action { color: #805400; }
+.chart-wrap svg { background: repeating-linear-gradient(0deg, transparent 0 calc(25% - 1px), #e5ebee calc(25% - 1px) 25%); }
+.chart-y-labels,
+.chart-x-labels { color: #64757d; }
+.telemetry-readings > div { border-color: #bbcbd1; }
+.telemetry-readings > div > span,
+.telemetry-readings > div > small,
+.chart-panel-heading span + span,
+.chart-legend,
+.camera-status { color: #61727a; }
+.intelligence-banner,
+.connection-panel,
+.incident-camera,
+.hardware-chain,
+.interpretation-list,
+.actuator-panel,
+.diagnostic-status,
+.system-log,
+.settings-callout { background: #f7f9fa; border-color: var(--line); }
+.intelligence-banner b,
+.intelligence-banner span,
+.confidence-card > span:nth-child(2),
+.confidence-card > span:nth-child(3) { color: #364950; }
+.intelligence-shield { color: #087c91; background: #eaf5f6; }
+.confidence-card { background: #f7f9fa; border-color: var(--line); }
+.confidence-card .eyebrow,
+.visual-result-row > span:last-child,
+.assessment-head,
+.assessment-row > span:first-child { color: #62727a; }
+.confidence-card.overall > span:nth-child(2) { color: #805400; }
+.uncertainty-note { background: #fff8ec; border-color: #e7d7b8; color: #71551d; }
+.uncertainty-note b { color: #76500e; }
+.assessment-head,
+.matrix-head,
+.incident-head,
+.system-log-heading { background: #f3f6f7; }
+.assessment-row > b,
+.matrix-row > strong,
+.matrix-name b,
+.stage-name b,
+.stage-details > div b,
+.decision-row b { color: #35474f; }
+.assessment-row > b small,
+.matrix-row > strong small,
+.matrix-name small,
+.stage-name small,
+.stage-time,
+.stage-details > div span { color: #687980; }
+.reliability { color: #4f626b; }
+.timeline-stage,
+.timeline-stage-head { border-color: var(--line-soft); }
+.stage-index { border-color: #ccd7db; color: #5e6e75; }
+.stage-ready { border-color: #bdd9dd; background: #edf7f8; color: #087c91; }
+.stage-name b { color: #34464e; }
+.health-summary-card > span:first-child,
+.health-summary-card > span:last-child { color: #5e7078; }
+.matrix-row { background: #fff; }
+.matrix-row:hover,
+.incident-row:hover,
+.incident-row.selected { background: #f4f8f9; }
+.sensor-symbol.cyan { background: #edf7f8; color: #087c91; }
+.sensor-symbol.amber { background: #fff5e4; color: #996000; }
+.sensor-symbol.red { background: #fff0ee; color: #b42318; }
+.interpretation-list b,
+.hardware-chain b,
+.connection-detail b,
+.incident-type b,
+.incident-decision b { color: #30434b; }
+.interpretation-list small,
+.hardware-chain small,
+.connection-detail span,
+.incident-detail-meta,
+.incident-type small,
+.incident-event small,
+.table-footer { color: #64757d; }
+.mission-warning { background: #fff4f1; border-color: #e7c8c3; color: #7e4039; }
+.mission-warning b { color: #8d3028; }
+.dpad button,
+.dpad-center { background: #f2f6f7; border-color: #cbd7dc; color: #41545c; }
+.dpad button:hover { background: #e6f3f5; color: #087c91; }
+.dpad-center { color: #6d7d84; }
+.movement-readout { border-color: var(--line); }
+.movement-readout p,
+.control-locked,
+.mission-progress-head > div span,
+.mission-checkpoints { color: #64757d; }
+.incident-row { color: #34464e; }
+.incident-row.selected { box-shadow: inset 2px 0 #b78127; }
+.incident-id small { color: #607078; }
+.incident-camera { background: #f5f8f9; border-color: #cbd7dc; color: #60727a; }
+.verification-status { background: #fff7e9; border-color: #ead9b9; color: #795a20; }
+.verification-status small { color: #786947; }
+.diagnostic-status { background: #fff8ec; border-color: #e7d7b8; }
+.diagnostic-status strong { color: #674a13; }
+.diagnostic-status small { color: #756542; }
+.system-log { background: #fff; }
+.system-log-heading,
+.system-log > div:not(:first-child) { border-color: var(--line-soft); color: #40535b; }
+.settings-callout { color: #087c91; }
+.settings-callout b { color: #314850; }
+.settings-callout small { color: #5d7078; }
+.about-logo > div:last-child b { color: #23343b; }
+.about-logo > div:last-child span,
+.about-status { color: #63737b; }
+.emergency-card { background: #fff4f2; border-color: #e7c8c3; }
+.emergency-heading { color: #a6342b; }
+.emergency-card p { color: #784b46; }
+.emergency-card > small { color: #805e59; }
+.modal-backdrop { background: #1b2b3280; }
+.confirm-modal { box-shadow: 0 20px 70px #22313b25; }
+.confirm-modal h2 { color: #1c2a31; }
+.confirm-modal > p { color: #53656e; }
+.modal-warning { background: #fff7e9; border-color: #ead9b9; color: #71551d; }
+.toast-message { background: #edf7f8; border-color: #bdd9dd; color: #314a52; box-shadow: 0 10px 30px #24353b20; }
+.notification-popover { box-shadow: 0 14px 35px #22313b20; }
+.notification-row { border-color: var(--line-soft); }
+.notification-row b { color: #2a3c43; }
+.notification-row small { color: #64757d; }
+.popover-heading { border-color: var(--line-soft); color: #25373e; }
+.global-footer { color: #65757d; }
+.device-telemetry-panel { margin-bottom: 13px; }
+.device-telemetry-panel .panel-title-row { align-items: center; }
+.device-telemetry-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0 14px 10px; color: #667780; font: 8px var(--mono); }
+.device-telemetry-meta b { color: #30434b; font-weight: 500; }
+.device-telemetry-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); border-top: 1px solid var(--line-soft); }
+.device-telemetry-grid > div { min-height: 65px; padding: 10px 14px; border-right: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
+.device-telemetry-grid span,
+.device-telemetry-grid strong,
+.device-telemetry-grid small { display: block; }
+.device-telemetry-grid span { color: #596c74; font-size: 9px; }
+.device-telemetry-grid strong { margin-top: 5px; color: #1d2c33; font: 14px var(--mono); }
+.device-telemetry-grid small { margin-top: 3px; color: #728087; font-size: 8px; }
+.device-detections { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 9px 14px 12px; color: #63747b; font-size: 9px; }
+.device-detections > span:first-child { margin-right: 4px; font: 8px var(--mono); }
+.device-telemetry-empty { display: flex; flex-direction: column; gap: 5px; border-top: 1px solid var(--line-soft); padding: 14px; color: #34474f; font-size: 10px; }
+.device-telemetry-empty small { color: #64757d; font-size: 9px; }
+.system-status.api-offline { color: #805400; }
+.system-status.api-online { color: #237a4d; }
+
+/* Slightly larger type keeps the dense operator view comfortable to scan. */
+:root { font-size: 14px; }
+.page-heading h1 { font-size: 23px; }
+.page-heading p { font-size: 12px; }
+.panel-title-row h2 { font-size: 13px; }
+.panel-title-row p { font-size: 10px; }
+.nav-item span:nth-child(2) { font-size: 13px; }
+.kpi-top > span,
+.kpi-status,
+.eyebrow,
+.nav-caption { font-size: 9px; }
+.kpi-bottom > span,
+.activity-copy span,
+.decision-row span,
+.incident-summary,
+.diagnostic-device-copy span { font-size: 9px; }
+.activity-copy b,
+.incident-event b,
+.matrix-name b,
+.diagnostic-device-copy b { font-size: 10px; }
+.device-telemetry-empty { font-size: 11px; }
+.global-footer { font-size: 8px; }
+
+/* Offline incident map */
+.map-page-heading { margin-bottom: 12px; }
+.map-safety-note,
+.map-integration-note { display: flex; align-items: flex-start; gap: 9px; padding: 10px 12px; border: 1px solid #e8d7b6; background: #fff8ec; color: #684f22; font-size: 10px; line-height: 1.5; margin-bottom: 12px; }
+.map-safety-note svg,
+.map-integration-note svg { flex: none; color: #8d5c00; }
+.map-safety-note b { color: #634400; }
+.map-message { display: flex; align-items: center; gap: 8px; padding: 9px 11px; margin-bottom: 10px; border: 1px solid var(--line); font-size: 10px; }
+.map-error { background: #fff1ef; border-color: #e4c3c0; color: #8e2c25; }
+.map-notice { background: #edf7f8; border-color: #c5dce2; color: #275b68; }
+.map-message button { margin-left: auto; border: 0; background: transparent; color: inherit; font-size: 16px; cursor: pointer; }
+.incident-map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 350px; align-items: start; gap: 12px; }
+.map-panel { overflow: hidden; }
+.map-panel .panel-title-row { align-items: center; }
+.map-header-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.map-online-warning { background: #fff8ec; border-color: #e8d1a7; color: #684f22; }
+.map-online-warning svg { flex: none; color: #8d5c00; }
+.map-wrap { position: relative; height: 480px; background: #edf1f2; }
+.offline-leaflet-map { height: 100%; width: 100%; background: #edf1f2; z-index: 1; }
+.offline-leaflet-map .leaflet-tile { filter: none; }
+.tile-warning { position: absolute; z-index: 500; top: 12px; left: 50%; transform: translateX(-50%); display: flex; align-items: flex-start; gap: 8px; width: min(440px, calc(100% - 24px)); padding: 10px 12px; border: 1px solid #dfcfad; background: #fffaf0f2; color: #654d20; box-shadow: 0 2px 8px #34464e1a; font-size: 9px; line-height: 1.45; }
+.tile-warning svg { flex: none; color: #8f600a; }
+.tile-warning b,.tile-warning small { display: block; }
+.tile-warning small { margin-top: 3px; color: #735f3c; }
+.map-overlay-note { position: absolute; z-index: 450; inset: 45% 12px auto; text-align: center; color: #6a7c83; font-size: 10px; pointer-events: none; }
+.map-legend { position: absolute; z-index: 450; left: 10px; bottom: 10px; display: flex; flex-wrap: wrap; gap: 10px; padding: 7px 9px; border: 1px solid #cbd6da; background: #ffffffed; color: #40545c; font-size: 8px; }
+.map-legend span { display: flex; align-items: center; gap: 5px; }
+.map-legend i { width: 8px; height: 8px; border: 1px solid #fff; outline: 1px solid #8b969a; border-radius: 50%; }
+.legend-incident { background: #b42318; }
+.legend-facility { background: #087c91; }
+.legend-event { background: #8355a0; }
+.map-attribution { padding: 6px 10px; border-top: 1px solid var(--line-soft); color: #607179; font-size: 8px; line-height: 1.4; }
+.nearby-method { display: flex; align-items: flex-start; gap: 6px; border-top: 1px solid var(--line-soft); padding: 8px 11px; color: #536871; font-size: 8px; line-height: 1.45; }
+.nearby-method svg { flex: none; color: #087c91; }
+.map-sidebar { display: flex; flex-direction: column; gap: 11px; }
+.map-search-panel .panel-title-row,
+.nearby-panel .panel-title-row,
+.incident-location-panel .panel-title-row,
+.facility-import-panel .panel-title-row,
+.event-register-panel .panel-title-row { padding-bottom: 9px; }
+.map-form { display: flex; flex-direction: column; gap: 9px; padding: 0 12px 12px; }
+.map-form label { display: flex; flex-direction: column; gap: 4px; color: #596c74; font: 8px var(--mono); letter-spacing: .3px; }
+.map-form input,
+.map-form select,
+.map-form textarea { width: 100%; min-height: 33px; padding: 7px 8px; border: 1px solid #cbd6db; border-radius: 0; background: #fff; color: #22343b; font: 10px 'DM Sans', Inter, Segoe UI, sans-serif; outline-offset: 1px; }
+.map-form input:focus,
+.map-form select:focus,
+.map-form textarea:focus { outline: 2px solid #6fa7b4; border-color: #6fa7b4; }
+.map-form input::placeholder,
+.map-form textarea::placeholder { color: #84939a; }
+.map-form input[type="file"] { font-size: 8px; }
+.map-form textarea { resize: vertical; }
+.coordinate-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.map-form-actions { display: flex; justify-content: space-between; gap: 7px; }
+.map-form-actions button { min-width: 0; padding-inline: 8px; }
+.map-form-hint,
+.import-disclaimer { margin: 0; color: #687981; font-size: 8px; line-height: 1.45; }
+.nearby-empty,.map-empty-line { padding: 12px; color: #5e7078; font-size: 9px; line-height: 1.5; }
+.nearby-list { padding: 0 10px 6px; }
+.nearby-row { display: grid; grid-template-columns: 20px minmax(0,1fr) auto; align-items: start; gap: 8px; padding: 9px 2px; border-top: 1px solid var(--line-soft); }
+.nearby-rank { display: grid; place-items: center; width: 18px; height: 18px; border: 1px solid #cbd8dc; color: #49616a; font: 8px var(--mono); }
+.nearby-row b,.nearby-row small { display: block; }
+.nearby-row b { color: #2c4149; font-size: 9px; font-weight: 600; }
+.nearby-row small { margin-top: 3px; color: #687981; font-size: 8px; line-height: 1.4; }
+.nearby-row > strong { color: #1d5e70; font: 12px var(--mono); text-align: right; }
+.nearby-row > strong small { font: 7px var(--mono); text-align: right; }
+.map-bottom-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(330px,.8fr); gap: 12px; margin-top: 12px; }
+.event-register { max-height: 320px; overflow: auto; }
+.event-register button { width: 100%; display: grid; grid-template-columns: 115px minmax(100px,1fr) auto; gap: 5px 9px; align-items: center; padding: 9px 12px; border: 0; border-top: 1px solid var(--line-soft); background: #fff; text-align: left; cursor: pointer; }
+.event-register button:hover { background: #f4f8f9; }
+.event-type-label { color: #79500c; font-size: 8px; }
+.event-register b { color: #2c4149; font-size: 9px; font-weight: 600; }
+.event-register button > span:nth-child(3),
+.event-register time { color: #64757d; font: 8px var(--mono); }
+.event-register time { grid-column: 2 / -1; }
+.import-form { border-top: 1px solid var(--line-soft); padding-top: 10px; }
+.facility-import-panel .button-primary { align-self: flex-start; }
+.map-integration-note { margin: 12px 0 0; background: #f7f9fa; border-color: var(--line); color: #536871; }
+.map-integration-note svg { color: #687981; }
+.leaflet-popup-content-wrapper,.leaflet-popup-tip { background: #fff; color: #23343b; }
+.leaflet-popup-content { font-size: 11px; line-height: 1.5; }
+.leaflet-control-attribution { color: #53656c!important; background: #ffffffdd!important; }
+.leaflet-control-attribution a { color: #175c6c!important; }
+
+@media (max-width: 1050px) {
+  .incident-map-layout { grid-template-columns: minmax(0,1fr) 310px; }
+  .map-bottom-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .map-panel .panel-title-row { align-items: flex-start; }
+  .map-header-actions { flex-direction: column; }
+  .incident-map-layout { grid-template-columns: 1fr; }
+  .map-wrap { height: 360px; }
+  .map-sidebar { display: grid; grid-template-columns: 1fr; }
+  .event-register button { grid-template-columns: 1fr auto; }
+  .event-type-label { grid-column: 1 / -1; }
+  .event-register time { grid-column: 1 / -1; }
+}
+
+@media (max-width: 760px) {
+  .camera-scene.camera-placeholder,
+  .camera-panel .camera-scene.camera-placeholder,
+  .live-camera-panel .camera-scene.camera-placeholder { height: 205px; }
+}

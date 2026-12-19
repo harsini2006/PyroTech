@@ -1,0 +1,10 @@
+{
+  "dataSource": "OpenStreetMap",
+  "dataLicense": "Open Database License (ODbL) 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "tileUrl": "/offline-map/tiles/{z}/{x}/{y}.png",
+  "minZoom": 1,
+  "maxZoom": 18,
+  "initialCenter": [20, 0],
+  "initialZoom": 2
+}
